@@ -1,0 +1,3 @@
+import mongoose from 'mongoose';
+const opportunitySchema=new mongoose.Schema({company:{type:mongoose.Schema.Types.ObjectId,ref:'User',required:true},title:{type:String,required:true},description:{type:String,required:true},responsibilities:[String],qualifications:[String],requiredSkills:[String],jobType:{type:String,enum:['Internship','Entry-Level Full-Time','Entry-Level Part-Time'],required:true},location:{type:String,required:true},salary:String,stipend:String,deadline:{type:Date,required:true},instructions:String,status:{type:String,enum:['pending','approved','rejected'],default:'pending'},views:{type:Number,default:0}},{timestamps:true});
+export default mongoose.model('Opportunity',opportunitySchema);

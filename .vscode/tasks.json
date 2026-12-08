@@ -1,0 +1,250 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Inspect prompt",
+			"type": "shell",
+			"command": "C:/Users/Nahid/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"-c",
+				"p=r'C:\\Users\\Nahid\\AppData\\Local\\Temp\\1796749945011-copilot-tool-output-13cf0ce0651441318587a80d00f2d0a0.txt';s=open(p,encoding='utf-8').read();print(s[s.find('# 5. STUDENT MODULE'):])"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Inspect remaining prompt",
+			"type": "shell",
+			"command": "C:/Users/Nahid/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"-c",
+				"\"p=r'C:\\Users\\Nahid\\AppData\\Local\\Temp\\1796749945011-copilot-tool-output-13cf0ce065144131858v80d00f2d0a0.txt';s=open(p,encoding='utf-8').read();print(s[s.find('# 5. STUDENT MODULE'):])\""
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Print remaining prompt",
+			"type": "shell",
+			"command": "C:/Users/Nahid/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"inspect_prompt.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "List prompt sections",
+			"type": "shell",
+			"command": "C:/Users/Nahid/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"inspect_prompt.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Extract section headings",
+			"type": "shell",
+			"command": "C:/Users/Nahid/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"inspect_prompt.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Inspect implementation instructions",
+			"type": "shell",
+			"command": "C:/Users/Nahid/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"inspect_prompt.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Create project directories",
+			"type": "shell",
+			"command": "powershell.exe",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"$dirs=@('client/src/components','client/src/context','client/src/layouts','client/src/pages','client/src/pages/student','client/src/pages/company','client/src/pages/admin','client/src/services','server/config','server/controllers','server/middleware','server/models','server/routes','server/uploads','server/scripts'); foreach($d in $dirs){New-Item -ItemType Directory -Force -Path $d | Out-Null}"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Create app directories",
+			"type": "shell",
+			"command": "C:/Users/Nahid/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"inspect_prompt.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Fix JSX attributes",
+			"type": "shell",
+			"command": "C:/Users/Nahid/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"inspect_prompt.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install project dependencies",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"install:all"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install dependencies with npm.cmd",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"run",
+				"install:all"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build CareerBridge client",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"install",
+				"&&",
+				"run",
+				"build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install root dependencies",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"install"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build frontend",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Remove temporary script",
+			"type": "shell",
+			"command": "C:/Users/Nahid/AppData/Local/Python/pythoncore-3.14-64/python.exe",
+			"args": [
+				"inspect_prompt.py"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Check server syntax",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"--check",
+				"server/server.js"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Check seed syntax",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"--check",
+				"server/scripts/seed.js"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Final syntax validation",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"--check",
+				"server/server.js"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build navigation changes",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Start CareerBridge frontend",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"run",
+				"dev",
+				"--prefix",
+				"client",
+				"--",
+				"--host",
+				"127.0.0.1"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Build job browse pages",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Check browse API syntax",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"--check",
+				"server/server.js"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run jobs frontend preview",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"run",
+				"dev",
+				"--prefix",
+				"client",
+				"--",
+				"--host",
+				"127.0.0.1"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Build UI spacing refinements",
+			"type": "shell",
+			"command": "npm.cmd",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false
+		}
+	]
+}
